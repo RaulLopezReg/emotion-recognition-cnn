@@ -1,0 +1,19 @@
+# Dataset de imágenes 
+images/
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Caché de Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Herramientas y sistema operativo
+repomix-output.xml
+.vscode/
+.DS_Store
+Thumbs.db
+ emotiondetector.h5
